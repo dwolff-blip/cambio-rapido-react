@@ -209,6 +209,11 @@ body {
   padding-bottom: 2rem;
 }
 
+.page-layout .single-page-layout {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+
 .primary-column,
 .sidebar-column {
   display: flex;
